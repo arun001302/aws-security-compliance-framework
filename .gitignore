@@ -1,0 +1,33 @@
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+
+# Terraform state files - these live in S3 not in git
+*.tfstate
+*.tfstate.backup
+
+# Terraform variable files - often contain sensitive values
+*.tfvars
+*.tfvars.json
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Lambda build artifacts
+lambda/*.zip
+lambda/**/*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
